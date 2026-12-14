@@ -10,3 +10,5 @@ cd ../..
 
 echo "Start CG Manifestation Schlagwortfolgen Extracting" && date
 $Metafacture_Runner -f cg_prod.flux -v TIMESTAMP="1"
+
+echo "Done: CG Manifestation Schlagwortfolgen Harvesting" && date

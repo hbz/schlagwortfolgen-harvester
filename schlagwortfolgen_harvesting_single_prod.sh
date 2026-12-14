@@ -17,3 +17,5 @@ $Metafacture_Runner -f harvestRecordsFromSru_prod.flux -v CATALOGUE=$Catalogue -
 
 echo $Catalogue": SWF Exctracting" && date
 $Metafacture_Runner -f extractRecordsWithSWF_prod.flux -v CATALOGUE=$Catalogue -v SYSTEM_ISIL=$System_Isil
+
+echo "Done: " $Catalogue "Schlagwortfolgen Harvesting" && date
