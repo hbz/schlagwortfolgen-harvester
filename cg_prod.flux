@@ -8,9 +8,9 @@ CG_AGGREGATION
 | open-file
 | decode-xml
 | handle-marcxml
-| batch-log("CG TOTAL: ${totalRecords}", batchSize="10")
+| batch-log("CG TOTAL: ${totalRecords}", batchSize="1000")
 | fix(FLUX_DIR + "cg-swk-extract.fix",*)
-| batch-log("HBZ CG RECORDS with SWK: ${totalRecords}", batchSize="10")
+| batch-log("HBZ CG RECORDS with SWK: ${totalRecords}", batchSize="1000")
 | encode-marcxml
 | write(CG_SWK_OUTPUT)
 ;
